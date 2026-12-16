@@ -1,0 +1,149 @@
+body {
+    font-family: Georgia, serif;
+    background-color: #dbf3e6;
+    color: #1d2b27;
+    line-height: 1.6;
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+header h1 {
+    text-align: center;
+    color: #2f5d50;
+}
+
+
+h1 {
+    color: #2f5d50;
+    margin-bottom: 0.3rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav a {
+    color: #2f5d50;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #c8871a;
+}
+
+nav a.current {
+    border-bottom: 2px solid #c8871a;
+}
+
+
+h2 {
+    color: #2f5d50;
+}
+
+main h2 {
+    font-size: 2rem;
+    text-align: center;
+    border-bottom: 3px solid #c8871a;
+    padding-bottom: 0.4rem;
+    letter-spacing: 1px;
+}
+
+p {
+    font-size: 1.1rem;
+    color: #334142;
+}
+
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #555555;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #9bb3aa;
+    padding: 0.5rem 0.8rem;
+    text-align: left;
+}
+
+th {
+    background-color: #e3ece9;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    max-width: 30rem;
+    padding: 0.4rem;
+    font: inherit;
+}
+
+button {
+    padding: 0.5rem 1.4rem;
+    font: inherit;
+    background-color: #2f5d50;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c8871a;
+}
+
+footer {
+    background-color: #d6d3d7;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+.info-section {
+    background-color: #ecf5f0;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #2f5d50;
+}
+
+.highlight {
+    color: #c8871a;
+    font-weight: bold;
+}
+
+#profile-photo {
+    text-align: center;
+}
+
+#profile-photo img {
+    border: 4px solid #2f5d50;
+    border-radius: 12px;
+}
+
+main {
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+}
