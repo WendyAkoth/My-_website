@@ -24,26 +24,29 @@
         <section>
             <h2>Subscribe to my newsletter</h2>
 
-            <form action="#" method="post">
-                <p>
-                    <label for="first-name">First name:</label><br>
-                    <input type="text" id="first-name" name="first-name" required>
-                </p>
+            <div action="#" method="post" class="newsletter-form">
+                <div class="fullname">
+                        <div class="name-box">
+                        <label for="first-name">First name:</label><br>
+                        <input type="text" id="first-name" name="first-name" required>
+                    </div>
+                </div>
 
-                <p>
-                    <label for="last-name">Last name:</label><br>
-                    <input type="text" id="last-name" name="last-name" required>
-                </p>
+                        <div class="name-box">
+                        <label for="last-name">Last name:</label><br>
+                         <input type="text" id="last-name" name="last-name" required>
+                    </div>
+                </div>
 
-                <p>
+                <div>
                     <label for="email">Email:</label><br>
                     <input type="email" id="email" name="email" required>
-                </p>
+                </div>
 
-                <p>
+                <div>
                     <input type="checkbox" id="consent" name="consent" value="yes" required>
                     <label for="consent">I agree to my email address being used to send me the newsletter.</label>
-                </p>
+                </div>
 
                 <button type="submit">Subscribe</button>
             </form>

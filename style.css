@@ -147,3 +147,100 @@ main {
     padding: 1.5rem;
     margin: 1.5rem 0;
 }
+
+/* The box around the whole form (newsletter) */
+.newsletter-form {
+    background-color: #ffffff;
+    border: 1px solid #9bb3aa;
+    border-left: 4px solid #2f5d50;
+    border-radius: 8px;
+    padding: 1.5rem;
+    max-width: 36rem;
+    margin: 1.5rem auto;
+}
+
+
+
+/* First and last name side by side */
+.fullname {
+    display: flex;
+    gap: 1rem;
+}
+
+.name-box {
+    flex: 1;
+    border: 1px solid #9bb3aa;
+    border-radius: 6px;
+    padding: 0.8rem;
+    background-color: #ffffff;
+}
+
+.name-box label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.name-box input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Spacing between fields */
+.newsletter-form div {
+    margin-bottom: 1rem;
+}
+
+.newsletter-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.newsletter-form input[type="text"],
+.newsletter-form input[type="email"] {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+
+/* Hero section styling */
+.hero {
+    background-color:#a9cac1;
+    color: #ecd6d6;
+    text-align: center;
+    padding: 4rem 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.hero h2 {
+    color: #ffffff;
+    font-size: 2.4rem;
+    border-bottom: none;
+    margin-top: 0;
+}
+
+.hero p {
+    color: #e3ece8;
+    font-size: 1.2rem;
+    max-width: 32rem;
+    margin: 0 auto 1.5rem;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #c8871a;
+    color: #ffffff;
+    padding: 0.7rem 1.6rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background-color: #ffffff;
+    color: #2f5d50;
+}
+
+
